@@ -1,0 +1,11 @@
+[general]
+import = ["~/.config/alacritty/theme.toml"]
+
+[font]
+normal = { family = "Iosevka", style = "Regular" }
+size = 18
+
+[window]
+dynamic_padding = true
+padding.x = 0
+padding.y = 0
